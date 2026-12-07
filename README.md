@@ -109,3 +109,7 @@ Gli addestramenti utilizzano seed fissi e le impostazioni che rendono determinis
 Nel modello per il prezzo il seed delle ottimizzazioni di Optuna e del LightGBM è fissato a 42 in tutte le ripetizioni (`CONFIG["seed_ottimizzazione"] = 42`), come nella tesi, per cui la variabilità tra i seed riflette soltanto l'addestramento della rete. Impostando `CONFIG["seed_ottimizzazione"] = None` anche questi elementi cambiano con il seed, come avviene nel modello per la volatilità.
 
 Se i risultati del seed indicato sono già presenti, lo script non lo addestra di nuovo (`CONFIG["riusa_risultati"] = True`) e ricalcola soltanto le tabelle e i grafici.
+
+## Licenza
+
+© 2026 Francesco Giovanni Langè. Tutti i diritti riservati. Il codice è pubblicato a scopo di consultazione e verifica dei risultati della tesi.
